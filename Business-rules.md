@@ -30,7 +30,7 @@
     - From second turn onwards until there one is picked.
 2. Village deliberates.
 3. Accusations.
-4. Last chance of defence and execution.
+4. Trial and execution.
 
 ### Status cleanse
 
