@@ -5,17 +5,18 @@
 ### Role order
 
 1. Thief.
-- Only the first turn.
+    - Only the first turn.
 2. Cupid.
-- Only the first turn.
+    - Only the first turn.
 3. Protector.
 4. Farseer.
 5. Fox.
 6. Werewolves.
 7. White werewolf.
-- Every two turns.
+    - Every two turns.
 8. Witch.
 9. Crow.
+    - Every two turns.
 
 ### Status cleanse
 
@@ -26,7 +27,7 @@
 ### Role order
 
 1. Major voting.
-- From second turn onwards until there one is picked.
+    - From second turn onwards until there one is picked.
 2. Village deliberates.
 3. Accusations.
 4. Last chance of defence and execution.
