@@ -1,7 +1,7 @@
-[Turns](#Turns)
-[Characters](#Characters)
-[Statuses](#Statuses)
-[End of game](#End of game)
+1. [Turns](#Turns)
+2. [Characters](#Characters)
+3. [Statuses](#Statuses)
+4. [End of game](#End of game)
 
 # Turns
 
