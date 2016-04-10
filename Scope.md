@@ -1,5 +1,14 @@
 # Planned features for next release
 
-- Player role assignation
-    - Initial assignation
-    - Role swapping
+- New game.
+    - Character selection.
+- Player role assignation.
+    - Initial character assignation.
+    - Role swapping.
+- Basic turns (day, night, count)
+- Characters
+    - Werewolves
+    - Villagers
+- Statuses
+    - Dead
+    - Major
