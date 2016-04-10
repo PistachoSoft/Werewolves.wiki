@@ -1,3 +1,8 @@
+[Turns](#Turns)
+[Characters](#Characters)
+[Statuses](#Statuses)
+[End of game](#End of game)
+
 # Turns
 
 ## Night
@@ -146,7 +151,7 @@
 
 ***
 
-# End of game conditions
+# End of game
 
 These conditions will be checked on every day to night transition and vice versa.
 
