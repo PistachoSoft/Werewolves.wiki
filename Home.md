@@ -1,5 +1,5 @@
 Welcome to the Werewolves-Mobile wiki!
 
 - [Requirements](requirements)
-- Business Rules
+- [Business rules](Business-rules)
 - Application Guide
