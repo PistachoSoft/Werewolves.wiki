@@ -4,6 +4,8 @@ Main requirements:
 
 - Mobile webapp.
 - Full local application (no internet connection).
+- New Game
+    - Before starting the game, the master can choose which Characters are going to be available.
 - Role to player assignment and edition.
     - Before the game starts the master should be able to assign roles in a fast way.
     - If there is some modification of the role of a player during the game, it should be easily swapped.
@@ -20,6 +22,7 @@ Main requirements:
     - Turns are divided in night and day.
     - Some characters will only appear or have different roles depending on the count of turns.
         - For instance, white werewolf only appears once every two nights.
+    - Every turn (night and day), order of actions will be done one by one and statuses or actions will be restricted by whose turn is it.
 - Expansion options.
     - Events (Not in scope yet).
     - City (Not in scope yet).
