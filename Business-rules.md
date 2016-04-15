@@ -29,7 +29,7 @@
 
 ### Dead resolutions
 
-1. Major reassign
+1. Mayor reassign
 2. Hunter
 
 ## Day turn
@@ -48,7 +48,7 @@
 
 ### Dead resolutions
 
-1. Major reassign
+1. Mayor reassign
 2. Hunter
 
 ***
@@ -135,11 +135,11 @@
 
 - This status is applied by the Crow and gets cleansed after the day turn.
 
-## Major
+## Mayor
 
-- Once a successful Major voting is finished, the chosen player gets this status.
-- The Major will have two votes instead of one, and in case of draw, the result will be the one of his choosing.
-- If the player with Major status gets killed, he will choose another player to be Major.
+- Once a successful Mayor voting is finished, the chosen player gets this status.
+- The Mayor will have two votes instead of one, and in case of draw, the result will be the one of his choosing.
+- If the player with Mayor status gets killed, he will choose another player to be Mayor.
 
 ## Idiot!
 
