@@ -23,14 +23,14 @@
 9. Crow.
     - Every two turns.
 
-### Status cleanse
-
-- Protected
-
 ### Dead resolutions
 
 1. Mayor reassign
 2. Hunter
+
+### Status cleanse
+
+- Protected
 
 ## Day turn
 
@@ -42,14 +42,14 @@
 3. Accusations.
 4. Trial and execution.
 
-### Status cleanse
-
-- Suspect
-
 ### Dead resolutions
 
 1. Mayor reassign
 2. Hunter
+
+### Status cleanse
+
+- Suspect
 
 ***
 
