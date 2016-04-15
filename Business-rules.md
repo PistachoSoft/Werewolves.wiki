@@ -27,11 +27,10 @@
 
 - Protected
 
-## Dead resolutions turn
+### Dead resolutions
 
 1. Major reassign
 2. Hunter
-3. Lovers
 
 ## Day turn
 
@@ -46,6 +45,11 @@
 ### Status cleanse
 
 - Suspect
+
+### Dead resolutions
+
+1. Major reassign
+2. Hunter
 
 ***
 
