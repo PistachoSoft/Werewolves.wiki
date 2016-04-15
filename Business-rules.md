@@ -25,8 +25,8 @@
 
 ### Dead resolutions
 
-1. Mayor reassign
-2. Hunter
+1. Hunter
+2. Mayor reassign
 
 ### Status cleanse
 
@@ -44,8 +44,8 @@
 
 ### Dead resolutions
 
-1. Mayor reassign
-2. Hunter
+1. Hunter
+2. Mayor reassign
 
 ### Status cleanse
 
