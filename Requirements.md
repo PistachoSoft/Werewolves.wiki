@@ -24,5 +24,6 @@ Main requirements:
         - For instance, white werewolf only appears once every two nights.
     - Every turn (night and day), order of actions will be done one by one and statuses or actions will be restricted by whose turn is it.
 - Expansion options.
+    - Black plague. (Not in scope yet). 
     - Events (Not in scope yet).
     - City (Not in scope yet).
