@@ -4,10 +4,10 @@
 - New game.
 - Character selection.
 - Player role assignation.
-- Basic turns (day, night, count)
+- Basic turns (day, night, count).
 - Characters
-    - Werewolves
-    - Villagers
+    - Werewolves.
+    - Villagers.
 - Statuses
-    - Dead
-    - Mayor
+    - Dead.
+    - Mayor.
