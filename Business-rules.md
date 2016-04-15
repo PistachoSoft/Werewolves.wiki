@@ -27,6 +27,12 @@
 
 - Protected
 
+## Dead resolutions turn
+
+1. Major reassign
+2. Hunter
+3. Lovers
+
 ## Day turn
 
 ### Role order
