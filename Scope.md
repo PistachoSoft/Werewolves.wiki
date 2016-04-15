@@ -12,4 +12,4 @@
     - Villagers
 - Statuses
     - Dead
-    - Major
+    - Mayor
