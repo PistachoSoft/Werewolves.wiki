@@ -36,7 +36,7 @@
 
 ### Role order
 
-1. Major voting.
+1. Mayor voting.
     - From second turn onwards until there one is picked.
 2. Village deliberates.
 3. Accusations.
